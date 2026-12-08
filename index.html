@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Arte del Discreto · Callado no es tonto</title>
+<meta name="claude:search" content="Página de ventas oscura y cinematográfica del ebook El Arte del Discreto, un manual práctico de psicología para personas reservadas. Estética noir con figura encapuchada, acentos dorados, cuenta atrás de la oferta de lanzamiento y botón de compra. Landing page de infoproducto.">
+<meta name="description" content="Manual práctico para quien observa en silencio. 156 páginas, 16 capítulos y un kit de herramientas para convertir tu silencio en tu mayor ventaja. Oferta de lanzamiento: 14,90 € con el Cuaderno del Discreto de regalo.">
+<meta name="theme-color" content="#0B0A09">
+<meta property="og:type" content="product">
+<meta property="og:title" content="El Arte del Discreto · Callado no es tonto">
+<meta property="og:description" content="Convierte tu silencio en tu mayor ventaja. Oferta de lanzamiento: 14,90 € + Cuaderno del Discreto de regalo.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Oswald:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero.webp" imagesrcset="assets/img/hero-800.webp 800w, assets/img/hero.webp 1400w" imagesizes="(max-width: 900px) 100vw, 60vw">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ============ INTRO (se muestra una vez por visita) ============ -->
+<div id="veil" aria-hidden="true">
+  <div class="veil-flame"></div>
+  <p class="veil-line"><span>Callado</span> <span>no es</span> <span>tonto.</span></p>
+  <button class="veil-skip" type="button">Entrar</button>
+</div>
+
+<!-- ============ BARRA DE OFERTA ============ -->
+<div id="offerbar" role="region" aria-label="Oferta de lanzamiento">
+  <a href="#oferta" class="ob-inner">
+    <span class="ob-tag">Oferta de lanzamiento</span>
+    <span class="ob-text when-live"><b>14,90 €</b> + Cuaderno de regalo · termina en</span>
+    <span class="ob-text when-expired">La oferta de lanzamiento ha terminado</span>
+    <span class="ob-count when-live" data-countdown="compact">--</span>
+  </a>
+</div>
+
+<canvas id="embers" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ HERO ============ -->
+<header id="hero" class="hero">
+  <div class="hero-media">
+    <img src="assets/img/hero.webp" srcset="assets/img/hero-800.webp 800w, assets/img/hero.webp 1400w" sizes="(max-width: 900px) 100vw, 60vw" alt="Figura encapuchada sin rostro que mueve un rey de ajedrez dorado en la oscuridad" fetchpriority="high">
+    <div class="hero-dark" aria-hidden="true"></div>
+  </div>
+  <div class="hero-copy">
+    <p class="kicker reveal">El Discreto presenta</p>
+    <h1 class="title">
+      <span class="t-small reveal">El arte</span>
+      <span class="t-big reveal">del Discreto</span>
+    </h1>
+    <div class="rule reveal"></div>
+    <p class="lead reveal">Mientras los demás hablan, tú ya has entendido la sala.<br>Este es el manual para convertir tu silencio en <em>tu mayor ventaja</em>.</p>
+    <div class="hero-cta reveal">
+      <a class="btn btn-gold" data-buy href="https://pay.hotmart.com/V108858449S?bid=1796758220068">
+        <span class="when-live">Quiero el manual · 14,90 €</span>
+        <span class="when-expired">Quiero el manual · 19 €</span>
+      </a>
+      <p class="micro when-live">Precio de lanzamiento + <b>Cuaderno del Discreto</b> de regalo. Solo durante <span data-countdown="words">7 días</span>.</p>
+      <p class="micro when-expired">Ebook en PDF · acceso inmediato tras la compra.</p>
+    </div>
+  </div>
+  <a href="#herida" class="scroll-hint" aria-label="Seguir bajando"><span></span></a>
+</header>
+
+<main>
+
+<!-- ============ LA HERIDA ============ -->
+<section id="herida" class="sec herida">
+  <p class="kicker reveal">Seguramente te lo han dicho</p>
+  <ul class="phrases">
+    <li class="strike">«Eres muy callado.»</li>
+    <li class="strike">«No sé qué piensas.»</li>
+    <li class="strike">«Tienes que soltarte más.»</li>
+    <li class="strike">«Habla más, hombre.»</li>
+  </ul>
+  <p class="verdict reveal">Callado <span class="gold">no es</span> tonto.</p>
+  <p class="body-text reveal">Quien observa en silencio suele ver antes el ambiente de una reunión, la tensión entre dos personas o la intención detrás de una frase amable. El problema nunca fue tu silencio. El problema es cuando <em>no lo eliges tú</em>.</p>
+</section>
+
+<!-- ============ MANIFIESTO / CITA ============ -->
+<section class="sec quote-sec">
+  <img class="quote-icon reveal" src="assets/img/vela.webp" alt="" width="200" height="200" loading="lazy">
+  <blockquote class="reveal">
+    «Es el recatado silencio<br>sagrado de la cordura.»
+    <cite>Baltasar Gracián · Oráculo manual, aforismo 3</cite>
+  </blockquote>
+  <p class="body-text reveal">En 1647, Gracián escribió 300 consejos para moverse con inteligencia entre envidias, rumores y juegos de poder. Cambia la corte por una oficina, un grupo de amigos o una familia, y verás que nada ha cambiado. <b>El Arte del Discreto</b> une esa sabiduría con la psicología actual y la convierte en herramientas que puedes usar mañana.</p>
+</section>
+
+<!-- ============ ¿TE RECONOCES? ============ -->
+<section class="sec mirror">
+  <div class="mirror-img reveal-img">
+    <img src="assets/img/parte1-900.webp" srcset="assets/img/parte1-900.webp 900w, assets/img/parte1.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw" alt="Figura encapuchada frente a un espejo roto donde su reflejo brilla en dorado" loading="lazy">
+  </div>
+  <div class="mirror-copy">
+    <p class="kicker reveal">Este libro es para ti si…</p>
+    <h2 class="h2 reveal">Te reconoces en dos o tres de estas frases</h2>
+    <ul class="checks">
+      <li class="reveal">Sueles ser quien más escucha y quien menos habla en un grupo.</li>
+      <li class="reveal">Ves cosas que los demás no ven, pero te cuesta convertirlas en algo útil.</li>
+      <li class="reveal">Te callas cosas importantes y luego te pasas la noche repasando lo que deberías haber dicho.</li>
+      <li class="reveal">Te cuesta decir que no, aunque por dentro lo tengas claro.</li>
+      <li class="reveal">En el trabajo sientes que tu valor no se ve porque no lo vendes, y otros se llevan el mérito.</li>
+      <li class="reveal">Tienes pocos amigos y no sabes si es una elección o un refugio.</li>
+    </ul>
+    <p class="body-text reveal">No necesitas más ruido. Necesitas <span class="gold">más fuerza</span>.</p>
+  </div>
+</section>
+
+<!-- ============ LAS 5 PARTES ============ -->
+<section id="partes" class="parts">
+  <div class="sec parts-head">
+    <p class="kicker reveal">Lo que hay dentro</p>
+    <h2 class="h2 big reveal">Cinco partes.<br>Dieciséis capítulos.<br><span class="gold">Un solo objetivo.</span></h2>
+    <p class="body-text reveal">Dejar de sentir que tu forma de ser es un problema que hay que arreglar, y empezar a usarla a tu favor.</p>
+  </div>
+
+  <article class="part" data-part>
+    <div class="part-bg"><img src="assets/img/parte1-900.webp" srcset="assets/img/parte1-900.webp 900w, assets/img/parte1.webp 1600w" sizes="100vw" alt="" loading="lazy"></div>
+    <div class="part-copy">
+      <span class="numeral">I</span>
+      <h3>Conocerte</h3>
+      <p class="part-claim">Qué te pasa de verdad. Sin etiquetas que no son tuyas.</p>
+      <ol>
+        <li><span class="n">01</span>Introversión, timidez y ansiedad social no son lo mismo</li>
+        <li><span class="n">02</span>Observar sin rumiar</li>
+        <li><span class="n">03</span>Tu energía social</li>
+      </ol>
+    </div>
+  </article>
+
+  <article class="part" data-part>
+    <div class="part-bg"><img src="assets/img/parte2-900.webp" srcset="assets/img/parte2-900.webp 900w, assets/img/parte2.webp 1600w" sizes="100vw" alt="" loading="lazy"></div>
+    <div class="part-copy">
+      <span class="numeral">II</span>
+      <h3>Leer a los demás</h3>
+      <p class="part-claim">Quién decide, quién manipula y quién te ningunea. Lo que observas, convertido en información.</p>
+      <ol>
+        <li><span class="n">04</span>Lo que dicen y lo que hacen</li>
+        <li><span class="n">05</span>Dinámicas de grupo: quién decide y quién es escuchado</li>
+        <li><span class="n">06</span>Personas difíciles: el que interrumpe, el que te ningunea y el que se aprovecha</li>
+      </ol>
+    </div>
+  </article>
+
+  <article class="part" data-part>
+    <div class="part-bg"><img src="assets/img/parte3-900.webp" srcset="assets/img/parte3-900.webp 900w, assets/img/parte3.webp 1600w" sizes="100vw" alt="" loading="lazy"></div>
+    <div class="part-copy">
+      <span class="numeral">III</span>
+      <h3>Hablar cuando importa</h3>
+      <p class="part-claim">Hablar poco y que, cuando hablas, la sala se calle.</p>
+      <ol>
+        <li><span class="n">07</span>Hablar poco y que pese</li>
+        <li><span class="n">08</span>Decir que no y poner límites</li>
+        <li><span class="n">09</span>Desacuerdos y conversaciones difíciles</li>
+        <li><span class="n">10</span>Hacerte visible en el trabajo sin dejar de ser tú</li>
+      </ol>
+    </div>
+  </article>
+
+  <article class="part" data-part>
+    <div class="part-bg"><img src="assets/img/parte4-900.webp" srcset="assets/img/parte4-900.webp 900w, assets/img/parte4.webp 1600w" sizes="100vw" alt="" loading="lazy"></div>
+    <div class="part-copy">
+      <span class="numeral">IV</span>
+      <h3>Vínculos</h3>
+      <p class="part-claim">Amistad, pareja y familia, cuando tu silencio se malinterpreta.</p>
+      <ol>
+        <li><span class="n">11</span>Pocos amigos: ¿refugio o escondite?</li>
+        <li><span class="n">12</span>Hacer y cuidar amistades siendo reservado</li>
+        <li><span class="n">13</span>Pareja y familia: cuando tu silencio se malinterpreta</li>
+      </ol>
+    </div>
+  </article>
+
+  <article class="part" data-part>
+    <div class="part-bg"><img src="assets/img/parte5-900.webp" srcset="assets/img/parte5-900.webp 900w, assets/img/parte5.webp 1600w" sizes="100vw" alt="" loading="lazy"></div>
+    <div class="part-copy">
+      <span class="numeral">V</span>
+      <h3>Criterio</h3>
+      <p class="part-claim">Callar el ruido de fuera y el de dentro. Decidir tú.</p>
+      <ol>
+        <li><span class="n">14</span>Ansiedad y ruido mental: qué puedes hacer tú y cuándo pedir ayuda</li>
+        <li><span class="n">15</span>Decidir con criterio propio</li>
+        <li><span class="n">16</span>Tu propio oráculo: escribe tus reglas</li>
+      </ol>
+    </div>
+  </article>
+</section>
+
+<!-- ============ MÉTODO: 4 OBJETOS ============ -->
+<section class="sec method">
+  <p class="kicker reveal">Un manual, no un libro de frases bonitas</p>
+  <h2 class="h2 reveal">Cada capítulo es un ritual de cuatro pasos</h2>
+  <div class="objects">
+    <div class="obj reveal" data-tilt>
+      <img src="assets/img/ojo.webp" alt="Ojo en un marco ovalado" width="520" height="520" loading="lazy">
+      <h3>Observa</h3><p>Una situación real, de las que te pasan a ti, para empezar.</p>
+    </div>
+    <div class="obj reveal" data-tilt>
+      <img src="assets/img/llave.webp" alt="Llave antigua dorada" width="520" height="520" loading="lazy">
+      <h3>Herramienta</h3><p>La técnica del capítulo, paso a paso y lista para usar.</p>
+    </div>
+    <div class="obj reveal" data-tilt>
+      <img src="assets/img/puerta.webp" alt="Puerta entreabierta con luz dorada" width="520" height="520" loading="lazy">
+      <h3>Ejercicio</h3><p>La práctica para hacer en tu vida, con espacio para escribir.</p>
+    </div>
+    <div class="obj reveal" data-tilt>
+      <img src="assets/img/vela.webp" alt="Vela encendida" width="520" height="520" loading="lazy">
+      <h3>Para recordar</h3><p>Las tres ideas que te llevas. Nada de relleno.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APRENDERÁS ============ -->
+<section class="sec learn">
+  <p class="kicker reveal">Lo que vas a dominar</p>
+  <h2 class="h2 reveal">El poder de quien <span class="gold">ve primero</span></h2>
+  <ol class="learn-list">
+    <li class="reveal"><b>Saber qué te pasa.</b> Distinguir introversión, timidez y ansiedad social, y saber cuál es la tuya.</li>
+    <li class="reveal"><b>Dejar de rumiar.</b> Separar los hechos de las películas que te montas.</li>
+    <li class="reveal"><b>Leer a las personas.</b> Quién decide, quién manipula y quién te ningunea en cualquier grupo.</li>
+    <li class="reveal"><b>Hablar poco y que pese.</b> Que se te escuche cuando por fin hablas.</li>
+    <li class="reveal"><b>Decir que no.</b> Poner límites con frases listas para usar.</li>
+    <li class="reveal"><b>No bloquearte.</b> Afrontar desacuerdos y conversaciones difíciles.</li>
+    <li class="reveal"><b>Hacerte visible.</b> Que tu trabajo se vea sin dejar de ser tú.</li>
+    <li class="reveal"><b>Cuidar tus vínculos.</b> Amistades, pareja y familia, aunque seas reservado.</li>
+    <li class="reveal"><b>Escribir tus reglas.</b> Decidir con criterio propio, como quien mueve las piezas.</li>
+  </ol>
+</section>
+
+<!-- ============ KIT ============ -->
+<section class="sec kit">
+  <div class="kit-head">
+    <img class="reveal" src="assets/img/llave.webp" alt="" width="160" height="160" loading="lazy">
+    <div>
+      <p class="kicker reveal">Incluye el Kit de herramientas</p>
+      <h2 class="h2 reveal">Si te pasa esto, <span class="gold">usa esto</span></h2>
+    </div>
+  </div>
+  <div class="kit-table reveal">
+    <div class="kr"><span>Le das vueltas a una situación</span><b>Hecho, película y plan</b></div>
+    <div class="kr"><span>Lo social te deja vacío</span><b>El presupuesto de energía</b></div>
+    <div class="kr"><span>Dudas de alguien</span><b>La ficha de patrón</b></div>
+    <div class="kr"><span>Te interrumpen o te ningunean</span><b>Pausa, nombra y pide</b></div>
+    <div class="kr"><span>Tienes que hablar en una reunión</span><b>Punto, razón y propuesta</b></div>
+    <div class="kr"><span>Te cuesta decir que no</span><b>El no en tres tiempos</b></div>
+    <div class="kr"><span>Tienes que decir algo incómodo</span><b>Hecho, efecto y petición</b></div>
+    <div class="kr"><span>Tu trabajo no se ve</span><b>El informe de tres líneas</b></div>
+    <div class="kr"><span>Tu silencio se malinterpreta</span><b>Traduce tu silencio</b></div>
+    <div class="kr"><span>Tu cabeza entra en bucle</span><b>Aparcar y actuar</b></div>
+  </div>
+  <p class="body-text center reveal">Una ficha por página, al final del libro. Para fotografiarla, imprimirla o tenerla en el móvil cuando la necesites.</p>
+</section>
+
+<!-- ============ OFERTA ============ -->
+<section id="oferta" class="offer">
+  <div class="offer-glow" aria-hidden="true"></div>
+  <div class="sec">
+    <p class="kicker reveal when-live">Oferta de lanzamiento · solo 7 días</p>
+    <p class="kicker reveal when-expired">El Arte del Discreto</p>
+    <h2 class="h2 big reveal when-live">Ahora o <span class="gold">después</span>.<br>Tú decides.</h2>
+    <h2 class="h2 big reveal when-expired">Empieza hoy.</h2>
+
+    <div class="countdown when-live reveal" aria-live="polite">
+      <div><span data-cd="d">00</span><small>días</small></div>
+      <div><span data-cd="h">00</span><small>horas</small></div>
+      <div><span data-cd="m">00</span><small>min</small></div>
+      <div><span data-cd="s">00</span><small>seg</small></div>
+    </div>
+
+    <div class="books">
+      <div class="book book-main reveal" data-tilt>
+        <img src="assets/img/ebook.webp" srcset="assets/img/ebook-500.webp 500w, assets/img/ebook.webp 900w" sizes="(max-width: 700px) 60vw, 320px" alt="Portada de El Arte del Discreto" loading="lazy">
+      </div>
+      <div class="plus when-live reveal">+</div>
+      <div class="book book-bonus when-live reveal" data-tilt>
+        <span class="ribbon">Regalo</span>
+        <img src="assets/img/cuaderno.webp" srcset="assets/img/cuaderno-450.webp 450w, assets/img/cuaderno.webp 800w" sizes="(max-width: 700px) 50vw, 260px" alt="Portada del Cuaderno del Discreto: 30 días" loading="lazy">
+      </div>
+    </div>
+
+    <div class="compare reveal">
+      <div class="plan plan-now">
+        <p class="plan-label when-live">Ahora · lanzamiento</p>
+        <p class="plan-label when-expired">Precio actual</p>
+        <p class="price when-live"><s>19 €</s> 14,90 €</p>
+        <p class="price when-expired">19 €</p>
+        <ul>
+          <li class="yes">Ebook en PDF de 156 páginas</li>
+          <li class="yes">16 capítulos en 5 partes</li>
+          <li class="yes">Kit de herramientas «si te pasa esto, usa esto»</li>
+          <li class="yes when-live"><b>Cuaderno del Discreto: 30 días</b> (71 páginas imprimibles, un reto diario de 15 minutos)</li>
+        </ul>
+        <a class="btn btn-gold btn-block" data-buy href="https://pay.hotmart.com/V108858449S?bid=1796758220068">
+          <span class="when-live">Lo quiero por 14,90 €</span>
+          <span class="when-expired">Lo quiero por 19 €</span>
+        </a>
+        <p class="micro center">Pago seguro con Hotmart · Acceso inmediato</p>
+      </div>
+      <div class="plan plan-later when-live">
+        <p class="plan-label">Cuando acabe la cuenta atrás</p>
+        <p class="price">19 €</p>
+        <ul>
+          <li class="yes">Ebook en PDF de 156 páginas</li>
+          <li class="yes">16 capítulos en 5 partes</li>
+          <li class="yes">Kit de herramientas</li>
+          <li class="no">Sin el Cuaderno del Discreto</li>
+        </ul>
+        <p class="later-note">Pagarás más y te llevarás menos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CUADERNO ============ -->
+<section class="sec notebook when-live">
+  <div class="nb-copy">
+    <p class="kicker reveal">El regalo de lanzamiento</p>
+    <h2 class="h2 reveal">Cuaderno del Discreto: 30 días</h2>
+    <p class="nb-sub reveal"><em>Convierte tu silencio en criterio.</em></p>
+    <p class="body-text reveal">Leer no te cambia. Usarlo, sí. El cuaderno te da un reto diario de 15 minutos durante 30 días, cada uno con una herramienta del libro. Cuatro semanas que recorren las partes del manual y un cierre para escribir tu propio criterio.</p>
+    <p class="body-text reveal"><b>71 páginas listas para imprimir.</b> Solo lo recibes si compras durante el lanzamiento.</p>
+  </div>
+  <div class="nb-img reveal" data-tilt>
+    <img src="assets/img/cuaderno.webp" srcset="assets/img/cuaderno-450.webp 450w, assets/img/cuaderno.webp 800w" sizes="(max-width: 900px) 70vw, 380px" alt="Portada del Cuaderno del Discreto" loading="lazy">
+  </div>
+</section>
+
+<!-- ============ HONESTIDAD ============ -->
+<section class="sec honest">
+  <div class="honest-grid">
+    <div class="reveal">
+      <h3>Lo que <span class="gold">es</span></h3>
+      <ul class="checks">
+        <li>Un manual práctico: un problema concreto por capítulo y una forma concreta de abordarlo.</li>
+        <li>Herramientas para entender mejor, protegerte mejor y relacionarte mejor.</li>
+        <li>Escrito en un tono cercano, directo y realista. Para usarlo, no para subrayarlo.</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <h3>Lo que <span class="dim">no es</span></h3>
+      <ul class="crosses">
+        <li>No es un manual para manipular a nadie. Si buscas trucos para dominar a otros, este no es tu libro.</li>
+        <li>No es un libro para cambiarte ni para convertirte en extrovertido.</li>
+        <li>No es terapia. Si la ansiedad o la tristeza mandan más que tú, habla con un profesional.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec faq">
+  <p class="kicker reveal">Preguntas</p>
+  <h2 class="h2 reveal">Antes de decidir</h2>
+  <details class="reveal"><summary>¿En qué formato llega?</summary><p>Es un PDF de 156 páginas. Lo puedes leer en el móvil, la tablet, el ordenador o un lector de libros electrónicos que abra PDF. Durante el lanzamiento recibes también el Cuaderno del Discreto en PDF, pensado para imprimir.</p></details>
+  <details class="reveal"><summary>¿Cómo lo recibo?</summary><p>El pago se hace en Hotmart. En cuanto se confirma, recibes por correo el acceso para descargar el ebook (y el cuaderno, si compras durante la oferta).</p></details>
+  <details class="reveal"><summary>¿Qué pasa cuando termina la cuenta atrás?</summary><p>El precio sube de 14,90 € a 19 € y el Cuaderno del Discreto deja de estar incluido. No es un truco: es el precio de lanzamiento para quienes llegan primero.</p></details>
+  <details class="reveal"><summary>¿Y si no me convence?</summary><p>Hotmart incluye una garantía de reembolso: si el libro no es para ti, puedes pedir la devolución desde tu cuenta de Hotmart dentro del plazo de garantía.</p></details>
+  <details class="reveal"><summary>No soy introvertido, soy tímido. ¿Me sirve?</summary><p>Sí. El primer capítulo está dedicado justo a eso: distinguir introversión, timidez y ansiedad social. A partir de ahí, cada herramienta te sirve tanto si callas por elección como si callas por miedo.</p></details>
+  <details class="reveal"><summary>¿Quién está detrás?</summary><p>El Discreto, un canal de YouTube sobre psicología para personas reservadas: <a href="https://www.youtube.com/@eldiscretox" target="_blank" rel="noopener">@eldiscretox</a>.</p></details>
+</section>
+
+<!-- ============ CIERRE ============ -->
+<section class="finale">
+  <div class="finale-bg"><img src="assets/img/parte5-900.webp" srcset="assets/img/parte5-900.webp 900w, assets/img/parte5.webp 1600w" sizes="100vw" alt="" loading="lazy"></div>
+  <div class="sec finale-copy">
+    <img class="king reveal" src="assets/img/rey.webp" alt="" width="200" height="200" loading="lazy">
+    <p class="finale-line reveal">El silencio ya lo tienes.</p>
+    <p class="finale-line big reveal">Ahora, <span class="gold">el arte</span>.</p>
+    <a class="btn btn-gold btn-lg reveal" data-buy href="https://pay.hotmart.com/V108858449S?bid=1796758220068">
+      <span class="when-live">Empezar hoy · 14,90 €</span>
+      <span class="when-expired">Empezar hoy · 19 €</span>
+    </a>
+    <p class="micro reveal when-live">Con el Cuaderno de regalo. Termina en <span data-countdown="compact">--</span>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p class="f-brand">El Discreto</p>
+  <p><a href="https://www.youtube.com/@eldiscretox" target="_blank" rel="noopener">YouTube · @eldiscretox</a></p>
+  <p class="f-legal">© <span id="year">2026</span> El Discreto. Este libro es una herramienta de autoconocimiento y práctica. No sustituye el diagnóstico ni el tratamiento de un profesional de la salud mental. Pagos procesados por Hotmart. Las citas de Baltasar Gracián proceden del <i>Oráculo manual y arte de prudencia</i> (1647).</p>
+</footer>
+
+<!-- Botón fijo en móvil -->
+<a id="sticky" class="btn btn-gold" data-buy href="https://pay.hotmart.com/V108858449S?bid=1796758220068">
+  <span class="when-live">14,90 € + Cuaderno · <span data-countdown="compact">--</span></span>
+  <span class="when-expired">Quiero el manual · 19 €</span>
+</a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
